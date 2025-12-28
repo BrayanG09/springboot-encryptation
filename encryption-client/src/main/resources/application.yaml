@@ -1,0 +1,12 @@
+server:
+  port: 8055
+spring:
+  application:
+    name: encryption-client
+provider:
+  base-url: http://localhost:8089
+crypto:
+  signing:
+    private-key-path: "C:\\Repositorios\\springboot-encryptation\\encryption-client-private.pem"
+  encryption:
+    public-key-path: "C:\\Repositorios\\springboot-encryptation\\encryption-server-public.pem"
